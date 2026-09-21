@@ -22,5 +22,5 @@
 <img alt="image" src="https://github.com/user-attachments/assets/1679088b-d7a8-45d4-9f05-04ba99680271" />
 
 # Interaction Hints setup
-* simply add the InteractionHints3D node as a child of the scene's root. further configuration is described on [[InteractionHints3D]]\
+* simply add the InteractionHints3D node as a child of the scene's root. further configuration is described on [[InteractionHints3D]]
 <img alt="image" src="https://github.com/user-attachments/assets/dea8b3cf-8816-4eef-a714-1692b19fb7c5" />
