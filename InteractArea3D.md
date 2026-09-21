@@ -22,10 +22,10 @@ Greys out the chosen action, making it unselectable.
 Enables disabled action.
 
 ### `hide_action(action_hint: String)`
-Hides action from InteractHint3D
+Hides action from InteractHint3D. Hidden actions will automatically be disabled.
 
 ### `show_action(action_hint: String)`
-Shows action on InteractHint3D
+Shows action on InteractHint3D. Shown actions will automatically be enabled.
 
 ### `send_start(action: InteractAction)`
 Signals that an action has started
