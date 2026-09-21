@@ -1,3 +1,13 @@
+# Project setup
+### Direct installation
+* Navigate to `Project -> Project Settings -> Globals -> Select Script/Scene` and add GlobalInteractData.gd
+<img width="1187" height="190" alt="image" src="https://github.com/user-attachments/assets/cc9faf77-7851-4689-b93f-46bc0e56a185" />
+
+### Asset Store installation
+* (pending approval but just enable the plugin on `Project -> Project Settings -> Plugins`)
+<img width="1180" height="160" alt="image" src="https://github.com/user-attachments/assets/61028e14-070d-49bb-93ad-e29b38bdaa47" />
+
+
 # Interactable object setup
 
 * Add an InteractArea3D as a child of your object.
