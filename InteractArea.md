@@ -1,4 +1,4 @@
-Inherits Area3D.
+Inherits Node.
 Main component of the system, holds and manages interactions.
 
 # Adding Actions
