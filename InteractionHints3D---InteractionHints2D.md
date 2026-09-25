@@ -1,7 +1,7 @@
-Places the interaction hints on the world as billboarded Sprite3Ds.
+Places the interaction hints on the world as billboarded Sprite3Ds or plain Sprite2Ds.
 
 # Setting it up
-Add a InteractionHints3D node to the root of the scene.\
+Add an InteractionHints(3D/2D) node to the root of the scene.\
 \
 <img width="328" height="147" alt="image" src="https://github.com/user-attachments/assets/f62d29eb-32c6-4b52-b818-9decc3b4a7ce" />
 \
